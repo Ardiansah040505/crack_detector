@@ -1,0 +1,3 @@
+/home/Ryan-Diferensial/kuliah/cracks/build/CMakeFiles/cracks.dir
+/home/Ryan-Diferensial/kuliah/cracks/build/CMakeFiles/edit_cache.dir
+/home/Ryan-Diferensial/kuliah/cracks/build/CMakeFiles/rebuild_cache.dir
