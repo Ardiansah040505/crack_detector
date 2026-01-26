@@ -2258,9 +2258,70 @@ CMakeFiles/cracks.dir/src/PhysicsList.cc.o
 CMakeFiles/cracks.dir/src/PrimaryGeneratorAction.cc.o
  /home/Ryan-Diferensial/kuliah/cracks/src/PrimaryGeneratorAction.cc
  /home/Ryan-Diferensial/kuliah/cracks/include/PrimaryGeneratorAction.hh
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Random/DRand48Engine.h
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Random/DualRand.h
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Random/Hurd160Engine.h
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Random/Hurd288Engine.h
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Random/JamesRandom.h
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Random/MTwistEngine.h
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Random/MixMaxRng.h
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Random/RandBinomial.h
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Random/RandBinomial.icc
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Random/RandBit.h
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Random/RandBit.icc
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Random/RandBreitWigner.h
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Random/RandBreitWigner.icc
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Random/RandChiSquare.h
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Random/RandChiSquare.icc
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Random/RandEngine.h
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Random/RandExpZiggurat.h
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Random/RandExponential.h
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Random/RandExponential.icc
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Random/RandFlat.h
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Random/RandFlat.icc
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Random/RandGamma.h
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Random/RandGamma.icc
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Random/RandGauss.h
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Random/RandGauss.icc
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Random/RandGaussQ.h
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Random/RandGaussQ.icc
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Random/RandGaussT.h
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Random/RandGaussT.icc
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Random/RandGaussZiggurat.h
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Random/RandGeneral.h
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Random/RandGeneral.icc
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Random/RandLandau.h
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Random/RandLandau.icc
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Random/RandPoisson.h
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Random/RandPoisson.icc
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Random/RandPoissonQ.h
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Random/RandPoissonQ.icc
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Random/RandPoissonT.h
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Random/RandPoissonT.icc
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Random/RandSkewNormal.h
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Random/RandSkewNormal.icc
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Random/RandStudentT.h
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Random/RandStudentT.icc
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Random/Random.h
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Random/Random.icc
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Random/RandomEngine.h
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Random/RandomEngine.icc
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Random/Randomize.h
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Random/RanecuEngine.h
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Random/Ranlux64Engine.h
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Random/RanluxEngine.h
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Random/RanluxppEngine.h
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Random/RanshiEngine.h
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Random/Stat.h
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Random/TripleRand.h
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Random/defs.h
  /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Units/PhysicalConstants.h
  /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Units/SystemOfUnits.h
  /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Units/defs.h
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Utility/defs.h
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Utility/memory.h
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Utility/noncopyable.h
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Utility/thread_local.h
  /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Vector/ThreeVector.h
  /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Vector/ThreeVector.icc
  /home/Ryan-Diferensial/miniconda3/envs/G4/include/CLHEP/Vector/defs.h
@@ -2296,16 +2357,20 @@ CMakeFiles/cracks.dir/src/PrimaryGeneratorAction.cc.o
  /home/Ryan-Diferensial/miniconda3/envs/G4/include/Geant4/G4VUserEventInformation.hh
  /home/Ryan-Diferensial/miniconda3/envs/G4/include/Geant4/G4VUserPrimaryGeneratorAction.hh
  /home/Ryan-Diferensial/miniconda3/envs/G4/include/Geant4/G4ios.hh
+ /home/Ryan-Diferensial/miniconda3/envs/G4/include/Geant4/Randomize.hh
  /home/Ryan-Diferensial/miniconda3/envs/G4/include/Geant4/evtdefs.hh
  /home/Ryan-Diferensial/miniconda3/envs/G4/include/Geant4/globals.hh
  /home/Ryan-Diferensial/miniconda3/envs/G4/include/Geant4/pwdefs.hh
  /home/Ryan-Diferensial/miniconda3/envs/G4/include/Geant4/templates.hh
  /home/Ryan-Diferensial/miniconda3/envs/G4/include/Geant4/tls.hh
  /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/algorithm
+ /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/array
  /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/atomic
+ /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/backward/auto_ptr.h
  /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/backward/binders.h
  /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/bit
  /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/bits/algorithmfwd.h
+ /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/bits/align.h
  /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/bits/alloc_traits.h
  /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/bits/allocated_ptr.h
  /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/bits/allocator.h
@@ -2328,6 +2393,7 @@ CMakeFiles/cracks.dir/src/PrimaryGeneratorAction.cc.o
  /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/bits/exception.h
  /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/bits/exception_defines.h
  /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/bits/exception_ptr.h
+ /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/bits/fstream.tcc
  /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/bits/functexcept.h
  /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/bits/functional_hash.h
  /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/bits/hash_bytes.h
@@ -2359,6 +2425,7 @@ CMakeFiles/cracks.dir/src/PrimaryGeneratorAction.cc.o
  /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/bits/refwrap.h
  /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/bits/requires_hosted.h
  /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/bits/shared_ptr.h
+ /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/bits/shared_ptr_atomic.h
  /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/bits/shared_ptr_base.h
  /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/bits/specfun.h
  /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/bits/sstream.tcc
@@ -2379,6 +2446,7 @@ CMakeFiles/cracks.dir/src/PrimaryGeneratorAction.cc.o
  /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/bits/stl_multimap.h
  /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/bits/stl_multiset.h
  /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/bits/stl_pair.h
+ /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/bits/stl_raw_storage_iter.h
  /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/bits/stl_set.h
  /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/bits/stl_tempbuf.h
  /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/bits/stl_tree.h
@@ -2403,6 +2471,7 @@ CMakeFiles/cracks.dir/src/PrimaryGeneratorAction.cc.o
  /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/climits
  /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/clocale
  /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/cmath
+ /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/compare
  /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/complex
  /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/concepts
  /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/condition_variable
@@ -2424,6 +2493,7 @@ CMakeFiles/cracks.dir/src/PrimaryGeneratorAction.cc.o
  /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/ext/numeric_traits.h
  /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/ext/string_conversions.h
  /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/ext/type_traits.h
+ /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/fstream
  /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/future
  /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/initializer_list
  /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/iomanip
@@ -2434,11 +2504,13 @@ CMakeFiles/cracks.dir/src/PrimaryGeneratorAction.cc.o
  /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/limits
  /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/locale
  /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/map
+ /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/memory
  /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/mutex
  /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/new
  /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/ostream
  /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/pstl/execution_defs.h
  /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/pstl/glue_algorithm_defs.h
+ /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/pstl/glue_memory_defs.h
  /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/pstl/pstl_config.h
  /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/ratio
  /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/set
@@ -2467,8 +2539,10 @@ CMakeFiles/cracks.dir/src/PrimaryGeneratorAction.cc.o
  /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/typeinfo
  /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/vector
  /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/x86_64-conda-linux-gnu/bits/atomic_word.h
+ /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/x86_64-conda-linux-gnu/bits/basic_file.h
  /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/x86_64-conda-linux-gnu/bits/c++allocator.h
  /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/x86_64-conda-linux-gnu/bits/c++config.h
+ /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/x86_64-conda-linux-gnu/bits/c++io.h
  /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/x86_64-conda-linux-gnu/bits/c++locale.h
  /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/x86_64-conda-linux-gnu/bits/cpu_defines.h
  /home/Ryan-Diferensial/miniconda3/envs/G4/lib/gcc/x86_64-conda-linux-gnu/14.3.0/include/c++/x86_64-conda-linux-gnu/bits/ctype_base.h
